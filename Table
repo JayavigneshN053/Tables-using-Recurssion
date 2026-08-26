@@ -1,0 +1,15 @@
+public class Recursion_Tab {
+	static int i=1;
+	public static void tab(int n) {
+		if(i<=10) {
+		System.out.println(i+"X"+n+"="+n*i);
+		i++;
+		tab(n);
+		}
+	}
+
+	public static void main(String[] args) {
+		tab(5);
+	}
+
+}
